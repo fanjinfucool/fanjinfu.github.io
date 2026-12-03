@@ -154,7 +154,39 @@
 </li>
 
 
+<li>
+<h4> <a href="-"> DualTCVA: Dual-Path Text-Conditioned Visual Adaptation for Multi-Label Zero-Shot Learning </a></h4>
+<span id="fu2020interpret"> Xiaowen Yan, Xiaohui Zhong, Jiangnan Li, Linqing Huang, <b>Jinfu Fan*</b>. </span>
+<br/>
+<span class="conf">AAAI</span>
+<a class="my_details" href="-">Full Text</a>
+<a class="my_details" data-toggle="collapse" href="#Yan2027interpret-abstract">Abstract</a>
+<a class="my_details" data-toggle="collapse" href="#Yan2027interpret-bibtex">BibTeX</a>
+<div id="fu2020interpret-materials">
+<pre class="pre collapse" id="Yan2027interpret-abstract">Multi-label zero-shot learning (ML-ZSL) recognizes multiple unseen classes by transferring knowledge from seen classes. Although CLIP provides strong open-vocabulary representations, its global image-text alignment may entangle object evidence with background context and class co-occurrence, causing absent but contextually related classes to receive high responses. Existing methods mainly apply polarity-aware textual modeling at the classifier side or refine features within a shared visual stream, preventing positive and negative semantics from independently shaping visual representation formation. We propose DualTCVA, which extends polarity modeling from classifier-side textual prompting to polarity-specific intermediate visual adaptation. It maintains two independently parameterized pathways from textual conditioning through visual encoding. Each pathway learns its own textual context and uses Text-Conditioned Visual Adapters to condition complete visual token sequences on the current prediction vocabulary across multiple frozen CLIP Transformer blocks. Zero-initialized gated residual connections preserve the pretrained representations at initialization. The pathways remain separate until class-wise differential scoring, which provides their only task-dependent coupling and induces opposite-signed score gradients without requiring pathway-specific supervision. All pretrained CLIP parameters remain frozen. DualTCVA achieves 
+ and mAP on MS-COCO and NUS-WIDE under ZSL, respectively. Experiments under GZSL, across different CLIP backbones, and in cross-dataset transfer settings further demonstrate its robustness and transferability. </pre>
+<pre class="pre collapse" id="Yan2027interpret-bibtex">-}
+</pre>
+</div>
+</li>
 
+
+
+<li>
+<h4> <a href="-"> Structured Readout–Representation Adaptation for Few-Shot Visual Regression </a></h4>
+<span id="fu2020interpret"> Fang Yuan, <b>Jinfu Fan*</b>, Guang-Yong Chen, Min Gan. </span>
+<br/>
+<span class="conf">AAAI</span>
+<a class="my_details" href="-">Full Text</a>
+<a class="my_details" data-toggle="collapse" href="#Yuan2027interpret-abstract">Abstract</a>
+<a class="my_details" data-toggle="collapse" href="#Yuan2027interpret-bibtex">BibTeX</a>
+<div id="fu2020interpret-materials">
+<pre class="pre collapse" id="Yuan2027interpret-abstract">Few-shot visual regression adaptation commonly applies generic first-order optimization to a nonlinear encoder and a linear readout, overlooking their partially separable structure. We first show that complete readout recalibration can remove a substantial, support-dependent portion of target-domain error while keeping the source encoder fixed, indicating that transferred representations may remain informative even when the source output mapping is misaligned. Motivated by this observation, we propose Recursive Readout Adaptation (RRA), which updates the source-initialized readout through covariance-aware recursive least squares with a persistent inverse-covariance state, without encoder backpropagation. When readout recalibration alone is insufficient, we further develop Gauss–Seidel Representation and Readout Adaptation (GS-RRA), which updates the encoder and then recalibrates the readout under the resulting feature geometry, thereby maintaining alignment as the representation evolves.We characterize the source-anchored RRA solution, show that the adapted readout preserves the source mapping along unsupported feature directions, and provide a local analysis relating readout misalignment to encoder-gradient error. Experiments on cross-domain head-pose estimation and age prediction across three target benchmarks and two backbones show that RRA closely matches batch ridge refitting, while GS-RRA achieves the lowest mean error in most medium- and large-support settings with favorable adaptation efficiency. </pre>
+<pre class="pre collapse" id="Yuan2027interpret-bibtex">-}
+</pre>
+</div>
+</li>
+	
 
 
 <!-- <li>
@@ -1644,6 +1676,7 @@ More Projects ...
 <p><span style="font-size: 23px;">•</span>   Pattern Recognition</p>
 <p><span style="font-size: 23px;">•</span>   Knowledge-Based Systems</p>
 <p><span style="font-size: 23px;">•</span>   Expert Systems With Applications</p>
+<p><span style="font-size: 23px;">•</span>   Medical Image Analysis</p>
 <p><span style="font-size: 23px;">•</span>   etc</p>
 
 <p><span style="font-size: 19px;">Reviewer of conferences:</strong></span> </p>
